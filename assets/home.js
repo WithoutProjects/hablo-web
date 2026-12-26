@@ -68,10 +68,8 @@
   
   var wipe = $(".wipe"), panels = $$(".wipe-panel");
   var mfLines = $$(".mf");
-  var roadPath = $("#roadPath"), roadWrap = $(".road-wrap"), steps = $$(".step");
+  var roadWrap = $(".road-wrap"), steps = $$(".step");
   var floatCta = $("#floatCta"), news = $("#newsletter"), foot = $(".foot");
-  var roadLen = roadPath ? roadPath.getTotalLength() : 0;
-  if (roadPath) { roadPath.style.strokeDasharray = roadLen; roadPath.style.strokeDashoffset = roadLen; }
 
   var lastY = window.scrollY, vel = 0, mx = 0, my = 0, t0 = performance.now(), ticking = false;
   window.addEventListener("pointermove", function (e) { mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; }, { passive: true });
@@ -117,10 +115,9 @@
     });
 
     // the lesson road draws itself; steps light up as it reaches them
-    if (roadPath && roadWrap) {
+    if (roadWrap) {
       var rb = roadWrap.getBoundingClientRect();
-      var rk = clamp((vh * 0.6 - rb.top) / rb.height, 0, 1);
-      roadPath.style.strokeDashoffset = roadLen * (1 - rk);
+      roadWrap.querySelector(".steps").style.setProperty("--fill", clamp((vh * 0.62 - rb.top - 36) / (rb.height - 72), 0, 1));
     }
     steps.forEach(function (s) { s.classList.toggle("on", s.getBoundingClientRect().top + 40 < vh * 0.62); });
 
@@ -152,7 +149,7 @@
   window.addEventListener("resize", onScroll);
   onScroll();
   if (!reduce) requestAnimationFrame(frame);
-  else { steps.forEach(function (s) { s.classList.add("on"); }); if (roadPath) roadPath.style.strokeDashoffset = 0; }
+  else { steps.forEach(function (s) { s.classList.add("on"); }); if (roadWrap) roadWrap.querySelector(".steps").style.setProperty("--fill", 1); }
 
   /* ---- courses: on touch screens the row in the middle of the screen fills with its colour ---- */
   if (window.matchMedia("(hover: none)").matches) {
@@ -240,17 +237,6 @@
     });
   }, { threshold: 0.6 });
   $$("[data-count]").forEach(function (d) { nio.observe(d); });
-
-  /* ---- gift cover tilts towards the pointer ---- */
-  var gift = $("#gift"), card = $(".gift-card");
-  if (gift && !reduce) {
-    gift.addEventListener("pointermove", function (e) {
-      var b = gift.getBoundingClientRect();
-      card.style.setProperty("--ry", ((e.clientX - b.left) / b.width - 0.5) * 18 + "deg");
-      card.style.setProperty("--rx", -((e.clientY - b.top) / b.height - 0.5) * 18 + "deg");
-    });
-    gift.addEventListener("pointerleave", function () { card.style.setProperty("--ry", "0deg"); card.style.setProperty("--rx", "0deg"); });
-  }
 
   /* ---- menu (small screens) ---- */
   var menuBtn = $("#menuBtn"), menu = $("#menu");
