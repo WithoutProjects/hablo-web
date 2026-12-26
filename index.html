@@ -24,6 +24,7 @@
   <nav class="bar-nav" aria-label="Main">
     <a href="#courses">Courses</a>
     <a href="#lesson">How it works</a>
+    <a href="resources/">Free worksheets</a>
     <a href="teachers/">Teachers</a>
     <a class="bar-cta" href="#newsletter">Free guide</a>
   </nav>
@@ -37,8 +38,9 @@
     <a href="#lesson"><span class="mono">02</span>How a lesson works</a>
     <a href="#verbs"><span class="mono">03</span>Verbs you can see</a>
     <a href="#newsletter"><span class="mono">04</span>Free guide</a>
-    <a href="teachers/"><span class="mono">05</span>For teachers</a>
-    <a href="support/"><span class="mono">06</span>Support</a>
+    <a href="resources/"><span class="mono">05</span>Free worksheets</a>
+    <a href="teachers/"><span class="mono">06</span>For teachers</a>
+    <a href="support/"><span class="mono">07</span>Support</a>
   </nav>
 </div>
 
@@ -63,7 +65,24 @@
   <p class="scroll-cue mono" aria-hidden="true">Scroll — empezamos</p>
 </section>
 
-<!-- 02 PANEL WIPE: the road changes colour as you move up -->
+<!-- 02 HOW A LESSON WORKS: the road draws itself -->
+<section class="lesson" id="lesson" aria-labelledby="lt">
+  <div class="sec-head">
+    <p class="label mono"><span class="dot"></span>How a lesson works</p>
+    <h2 id="lt" class="split">A few quiet minutes. Never more than 15 questions in a row.</h2>
+  </div>
+  <div class="road-wrap">
+    <ol class="steps">
+      <li class="step" style="--t:var(--sage)"><span class="node">1</span><div><p class="mono">Step 01</p><h3>New words first</h3><p>Every lesson opens by matching each new word to its translation. You never meet a word you have not seen.</p></div></li>
+      <li class="step" style="--t:var(--blue-t)"><span class="node">2</span><div><p class="mono">Step 02</p><h3>One idea</h3><p>One person, one rule, explained in your own language. Short, clear, with examples.</p></div></li>
+      <li class="step" style="--t:var(--terracotta)"><span class="node">3</span><div><p class="mono">Step 03</p><h3>Two exercises</h3><p>Use it straight away. Then the next idea, two more exercises, and so on.</p></div></li>
+      <li class="step" style="--t:var(--plum)"><span class="node">4</span><div><p class="mono">Step 04</p><h3>A mix at the end</h3><p>Everything together, so it sticks. Your mistakes wait until you get them right.</p></div></li>
+      <li class="step" style="--t:var(--ochre)"><span class="node">5</span><div><p class="mono">Step 05</p><h3>A 10-question unit test</h3><p>Pass it and the next unit opens. Pass it early and skip what you already know.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 03 PANEL WIPE: the road changes colour as you move up -->
 <section class="wipe" aria-label="Eight levels, eight colours">
   <div class="wipe-stick">
     <div class="wipe-panel p1"><span class="mono">Level 1 · A0–A1</span><b lang="es">Hola.</b></div>
@@ -114,27 +133,6 @@
     <li class="course" style="--t:var(--teal)"><span class="c-n mono">06</span><span class="c-name">Русский</span><span class="c-en">Russian</span><span class="c-meta mono">56 units · A0–C2</span><span class="c-hi" lang="ru">привет</span></li>
   </ol>
   <p class="courses-note mono">Explanations in English, Español, Italiano, Français, Українська, Deutsch, Português or 中文</p>
-</section>
-
-<!-- 06 HOW A LESSON WORKS: the road draws itself -->
-<section class="lesson" id="lesson" aria-labelledby="lt">
-  <div class="sec-head">
-    <p class="label mono"><span class="dot"></span>How a lesson works</p>
-    <h2 id="lt" class="split">A few quiet minutes. Never more than 15 questions in a row.</h2>
-  </div>
-  <div class="road-wrap">
-    <svg class="road" viewBox="0 0 400 1200" preserveAspectRatio="none" aria-hidden="true">
-      <path class="road-bg" d="M200 20 C 380 140, 380 260, 200 320 S 20 500, 200 620 S 380 800, 200 920 S 20 1080, 200 1180"/>
-      <path class="road-fg" id="roadPath" d="M200 20 C 380 140, 380 260, 200 320 S 20 500, 200 620 S 380 800, 200 920 S 20 1080, 200 1180"/>
-    </svg>
-    <ol class="steps">
-      <li class="step" style="--t:var(--sage)"><span class="node">1</span><div><p class="mono">Step 01</p><h3>New words first</h3><p>Every lesson opens by matching each new word to its translation. You never meet a word you have not seen.</p></div></li>
-      <li class="step" style="--t:var(--blue-t)"><span class="node">2</span><div><p class="mono">Step 02</p><h3>One idea</h3><p>One person, one rule, explained in your own language. Short, clear, with examples.</p></div></li>
-      <li class="step" style="--t:var(--terracotta)"><span class="node">3</span><div><p class="mono">Step 03</p><h3>Two exercises</h3><p>Use it straight away. Then the next idea, two more exercises, and so on.</p></div></li>
-      <li class="step" style="--t:var(--plum)"><span class="node">4</span><div><p class="mono">Step 04</p><h3>A mix at the end</h3><p>Everything together, so it sticks. Your mistakes wait until you get them right.</p></div></li>
-      <li class="step" style="--t:var(--ochre)"><span class="node">5</span><div><p class="mono">Step 05</p><h3>A 10-question unit test</h3><p>Pass it and the next unit opens. Pass it early and skip what you already know.</p></div></li>
-    </ol>
-  </div>
 </section>
 
 <!-- 07 SCROLLYTELLING PHONE -->
@@ -199,13 +197,13 @@
 </section>
 
 <!-- 10 NEWSLETTER -->
-<section class="news" id="newsletter" aria-labelledby="nt">
+<section class="news" aria-labelledby="nt">
   <div class="news-mq" aria-hidden="true">
     <div class="mq-track"><span>Free guide</span><b>—</b><span>Guía gratis</span><b>—</b><span>One email a month</span><b>—</b><span>Free guide</span><b>—</b><span>Guía gratis</span><b>—</b><span>One email a month</span><b>—</b></div>
   </div>
-  <div class="news-grid">
+  <div class="news-grid" id="newsletter">
     <div class="gift" id="gift">
-      <div class="gift-card"><img src="assets/gift/verbs-guide-cover.jpg" alt="Cover of the free guide Spanish verbs on one page" width="540" height="675" loading="lazy"></div>
+      <div class="gift-card"><img src="assets/home/guide-page1.jpg" alt="First page of the free guide Spanish verbs on one page" width="1323" height="1871" loading="lazy" decoding="async"></div>
       <span class="gift-tag mono">PDF · 6 pages · free</span>
     </div>
     <div class="news-body">
@@ -266,9 +264,10 @@
     <ul class="foot-links">
       <li><a href="https://apps.apple.com/app/id6826839729"><span class="mono">01</span>App Store<b aria-hidden="true">↗</b></a></li>
       <li><a href="#newsletter"><span class="mono">02</span>Free guide<b aria-hidden="true">→</b></a></li>
-      <li><a href="teachers/"><span class="mono">03</span>Teachers<b aria-hidden="true">→</b></a></li>
-      <li><a href="press/"><span class="mono">04</span>Press<b aria-hidden="true">→</b></a></li>
-      <li><a href="mailto:infomatrs@gmail.com"><span class="mono">05</span>Email<b aria-hidden="true">↗</b></a></li>
+      <li><a href="resources/"><span class="mono">03</span>Free worksheets<b aria-hidden="true">→</b></a></li>
+      <li><a href="teachers/"><span class="mono">04</span>Teachers<b aria-hidden="true">→</b></a></li>
+      <li><a href="press/"><span class="mono">05</span>Press<b aria-hidden="true">→</b></a></li>
+      <li><a href="mailto:infomatrs@gmail.com"><span class="mono">06</span>Email<b aria-hidden="true">↗</b></a></li>
     </ul>
   </div>
   <div class="foot-base mono">
