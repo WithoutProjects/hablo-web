@@ -1,0 +1,27 @@
+.crumbs{font-size:14px;color:var(--muted);margin:36px 0 -28px}.crumbs a{color:var(--muted)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.facts li{font-size:14px;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--muted);background:var(--card)}
+.actions .pill{margin:0 8px 8px 0}
+.pill.alt{background:transparent;color:var(--blue);border:1.5px solid var(--blue)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:24px 0}
+.card h3{margin-top:0}
+.lesson{border-top:1px solid var(--line);margin-top:40px}
+.rule{margin:18px 0;padding-left:16px;border-left:3px solid var(--line)}
+.rule p{margin:6px 0}
+.bricks{font-size:20px;font-weight:600}
+.chunk{font-weight:600}
+.ex{margin:6px 0;padding-left:20px}.ex li{margin:2px 0}
+.tr{color:var(--muted)}.ex .tr:before{content:"→ "}
+.words summary,.exercises summary{cursor:pointer;color:var(--blue)}
+.words table{border-collapse:collapse;margin:8px 0;font-size:15px}
+.words td{padding:3px 14px 3px 0;border-bottom:1px solid var(--line)}
+.exercises li{margin:0 0 14px}.exercises p{margin:0}
+.blank{display:inline-block;min-width:3em;border-bottom:2px solid var(--orange);color:transparent}
+.units{columns:2;column-gap:28px;padding-left:28px}.units li{break-inside:avoid;margin:0 0 6px}
+.pager{display:flex;justify-content:space-between;gap:16px;margin-top:32px;font-size:15px}
+@media(max-width:560px){.units{columns:1}.pager{flex-direction:column}}
+.conj{border-collapse:collapse;margin:12px 0 18px;font-size:15px;width:100%}
+.conj th,.conj td{border-bottom:1px solid var(--line);padding:6px 10px 6px 0;text-align:left;vertical-align:top}
+.conj th{color:var(--muted);font-weight:600}
+.topics{padding-left:24px}.topics li{margin:0 0 14px}
+.card ul{margin:8px 0}
