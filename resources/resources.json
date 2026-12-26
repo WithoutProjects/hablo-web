@@ -1,0 +1,113 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "spanish-present-tense-worksheets",
+   "course": "es",
+   "lang": "en",
+   "level": "A1–A2",
+   "title": "Spanish present tense worksheets",
+   "subtitle": "Regular -ar, -er, -ir verbs, the irregular yo forms and stem-changing verbs, with 6 exercises and an answer key.",
+   "pages": 6,
+   "pdf": "https://withoutprojects.github.io/hablo-web/resources/files/hablo-spanish-present-tense-worksheets.pdf",
+   "page": "https://withoutprojects.github.io/hablo-web/resources/spanish-present-tense-worksheets/",
+   "image": "https://withoutprojects.github.io/hablo-web/resources/img/hablo-spanish-present-tense-worksheets.jpg"
+  },
+  {
+   "id": "ser-vs-estar-worksheets",
+   "course": "es",
+   "lang": "en",
+   "level": "A1–B1",
+   "title": "Ser vs estar worksheets",
+   "subtitle": "One question that decides ser or estar, both verbs conjugated, adjectives that change meaning, 5 exercises and an answer key.",
+   "pages": 5,
+   "pdf": "https://withoutprojects.github.io/hablo-web/resources/files/hablo-ser-vs-estar-worksheets.pdf",
+   "page": "https://withoutprojects.github.io/hablo-web/resources/ser-vs-estar-worksheets/",
+   "image": "https://withoutprojects.github.io/hablo-web/resources/img/hablo-ser-vs-estar-worksheets.jpg"
+  },
+  {
+   "id": "spanish-for-beginners-activity-book",
+   "course": "es",
+   "lang": "en",
+   "level": "A0–A1",
+   "title": "Spanish for beginners activity book",
+   "subtitle": "Greetings, numbers 0–20, colours, family and the days of the week, with word banks, a word search, matching games and answers.",
+   "pages": 6,
+   "pdf": "https://withoutprojects.github.io/hablo-web/resources/files/hablo-spanish-for-beginners-activity-book.pdf",
+   "page": "https://withoutprojects.github.io/hablo-web/resources/spanish-for-beginners-activity-book/",
+   "image": "https://withoutprojects.github.io/hablo-web/resources/img/hablo-spanish-for-beginners-activity-book.jpg"
+  },
+  {
+   "id": "spanish-preterite-vs-imperfect-worksheets",
+   "course": "es",
+   "lang": "en",
+   "level": "A2–B1",
+   "title": "Spanish preterite vs imperfect worksheets",
+   "subtitle": "How to choose between the two past tenses, regular and key irregular forms, signal words, a story to complete and an answer key.",
+   "pages": 5,
+   "pdf": "https://withoutprojects.github.io/hablo-web/resources/files/hablo-spanish-preterite-vs-imperfect-worksheets.pdf",
+   "page": "https://withoutprojects.github.io/hablo-web/resources/spanish-preterite-vs-imperfect-worksheets/",
+   "image": "https://withoutprojects.github.io/hablo-web/resources/img/hablo-spanish-preterite-vs-imperfect-worksheets.jpg"
+  },
+  {
+   "id": "italian-present-tense-worksheets",
+   "course": "it",
+   "lang": "en",
+   "level": "A1–A2",
+   "title": "Italian present tense worksheets",
+   "subtitle": "Regular -are, -ere, -ire verbs, the -isc- verbs, essere, avere, andare and fare, with 6 exercises and an answer key.",
+   "pages": 5,
+   "pdf": "https://withoutprojects.github.io/hablo-web/resources/files/hablo-italian-present-tense-worksheets.pdf",
+   "page": "https://withoutprojects.github.io/hablo-web/resources/italian-present-tense-worksheets/",
+   "image": "https://withoutprojects.github.io/hablo-web/resources/img/hablo-italian-present-tense-worksheets.jpg"
+  },
+  {
+   "id": "french-present-tense-worksheets",
+   "course": "fr",
+   "lang": "en",
+   "level": "A1–A2",
+   "title": "French present tense worksheets",
+   "subtitle": "Regular -er, -ir and -re verbs, être, avoir, aller and faire, the silent endings, 6 exercises and an answer key.",
+   "pages": 5,
+   "pdf": "https://withoutprojects.github.io/hablo-web/resources/files/hablo-french-present-tense-worksheets.pdf",
+   "page": "https://withoutprojects.github.io/hablo-web/resources/french-present-tense-worksheets/",
+   "image": "https://withoutprojects.github.io/hablo-web/resources/img/hablo-french-present-tense-worksheets.jpg"
+  },
+  {
+   "id": "ingles-presente-simple-ejercicios",
+   "course": "en",
+   "lang": "es",
+   "level": "A1–A2",
+   "title": "Presente simple en inglés: fichas con ejercicios",
+   "subtitle": "El verbo to be, la -s de la tercera persona, do y does en negativas y preguntas, 6 ejercicios y soluciones. Explicado en español.",
+   "pages": 5,
+   "pdf": "https://withoutprojects.github.io/hablo-web/resources/files/hablo-ingles-presente-simple-ejercicios.pdf",
+   "page": "https://withoutprojects.github.io/hablo-web/resources/ingles-presente-simple-ejercicios/",
+   "image": "https://withoutprojects.github.io/hablo-web/resources/img/hablo-ingles-presente-simple-ejercicios.jpg"
+  },
+  {
+   "id": "russian-alphabet-worksheet",
+   "course": "ru",
+   "lang": "en",
+   "level": "A0",
+   "title": "Russian alphabet worksheet",
+   "subtitle": "All 33 Cyrillic letters in three easy groups (familiar, false friends, new), with sounds, example words, reading and writing practice and answers.",
+   "pages": 6,
+   "pdf": "https://withoutprojects.github.io/hablo-web/resources/files/hablo-russian-alphabet-worksheet.pdf",
+   "page": "https://withoutprojects.github.io/hablo-web/resources/russian-alphabet-worksheet/",
+   "image": "https://withoutprojects.github.io/hablo-web/resources/img/hablo-russian-alphabet-worksheet.jpg"
+  },
+  {
+   "id": "ukrainian-alphabet-worksheet",
+   "course": "uk",
+   "lang": "en",
+   "level": "A0",
+   "title": "Ukrainian alphabet worksheet",
+   "subtitle": "All 33 letters of the Ukrainian alphabet in three easy groups (familiar, false friends, new), with sounds, example words, reading and writing practice and answers.",
+   "pages": 6,
+   "pdf": "https://withoutprojects.github.io/hablo-web/resources/files/hablo-ukrainian-alphabet-worksheet.pdf",
+   "page": "https://withoutprojects.github.io/hablo-web/resources/ukrainian-alphabet-worksheet/",
+   "image": "https://withoutprojects.github.io/hablo-web/resources/img/hablo-ukrainian-alphabet-worksheet.jpg"
+  }
+ ]
+}
