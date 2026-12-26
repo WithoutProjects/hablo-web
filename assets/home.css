@@ -1,4 +1,4 @@
-/* Hablo home: calm, clean, muted tones (the app's level palette), system font, soft shapes. */
+/* Hablo home: calm, clean, muted tones (the app's level palette), system font. */
 :root{
   --paper:#F5F3EE;--paper-2:#EDEAE3;--card:#FFFFFF;--ink:#1C1F26;--ink-2:#2A2E38;--muted:#6E7280;--line:#E2DED5;
   /* app level tones (Theme/Style.swift, deep variants) */
@@ -92,16 +92,6 @@ em{font-style:normal;color:var(--sage)}
 .scroll-cue{position:absolute;right:calc(var(--pad) - 6px);top:50%;writing-mode:vertical-rl;color:var(--muted);z-index:2}
 .scroll-cue::after{content:"";display:block;width:1px;height:60px;margin:14px auto 0;background:linear-gradient(var(--muted),transparent);animation:cue 2.2s ease-in-out infinite}
 @keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-.shapes{position:absolute;inset:0;z-index:1;pointer-events:none}
-.shape{position:absolute;opacity:.9;will-change:transform}
-.shape path,.shape circle,.shape rect{fill:currentColor}
-.s1{color:var(--terracotta);width:clamp(70px,9vw,150px);right:22%;top:42%}
-.s2{color:var(--sage);width:clamp(60px,8vw,130px);right:36%;top:62%;rotate:12deg}
-.s3{color:var(--rose);width:clamp(46px,5vw,90px);right:7%;top:62%;rotate:14deg}
-.s4{color:var(--ochre);width:clamp(56px,6vw,110px);left:54%;top:11%}
-.s5{color:var(--blue-t);width:clamp(60px,7vw,120px);right:5%;top:12%;rotate:-6deg}
-.s6{color:var(--plum);width:clamp(40px,4.5vw,80px);left:44%;top:70%}
-.shape svg{width:100%}
 
 /* ---------- panel wipe ---------- */
 .wipe{height:320vh;position:relative}
@@ -136,9 +126,7 @@ section{position:relative}
 .marquee{padding:8vh 0;border-block:1px solid var(--line);overflow:hidden;background:var(--paper-2)}
 .mq-row{overflow:hidden;white-space:nowrap}
 .mq-track{display:inline-flex;align-items:center;gap:clamp(24px,3vw,48px);padding-right:clamp(24px,3vw,48px);will-change:transform;font-size:clamp(56px,9vw,150px);font-weight:800;letter-spacing:-.05em;line-height:1.08}
-.mq-track i{flex:none;width:.42em;height:.42em;border-radius:30%}
-.mq-track i.b1{background:var(--sage);border-radius:50%}.mq-track i.b2{background:var(--terracotta)}.mq-track i.b3{background:var(--ochre);border-radius:50% 50% 50% 8%}
-.mq-track i.b4{background:var(--blue-t);border-radius:50%}.mq-track i.b5{background:var(--plum);border-radius:24%;rotate:14deg}.mq-track i.b6{background:var(--rose);border-radius:50% 8% 50% 50%}
+.mq-track i{flex:none;width:.16em;height:.16em;border-radius:50%;background:var(--sage)}
 .mq-track.outline span{color:transparent;-webkit-text-stroke:1.5px var(--ink)}
 
 /* ---------- courses ---------- */
@@ -297,7 +285,6 @@ section{position:relative}
   .scroll-cue{display:none}
   .hero-title{margin-top:4vh;font-size:21.5vw}
   .hero{justify-content:flex-end;padding-bottom:40px}
-  .shape{opacity:.85}.s1{right:auto;left:8%;top:13%;width:64px}.s2{right:10%;top:22%;width:58px}.s4{left:44%;right:auto;top:28%;width:52px}.s5{display:block;right:36%;top:12%;width:42px}.s6{left:16%;top:31%;width:36px}.s3{display:block;right:6%;top:36%;width:34px}
   .course{grid-template-columns:44px 1fr;row-gap:2px}
   .c-en{display:none}.c-meta{grid-column:2}.c-hi{right:var(--pad)}
   .road{left:44px;width:60px;transform:none}

@@ -65,7 +65,7 @@
 
   /* ---- elements used by the scroll loop ---- */
   var bar = $("#bar"), progress = $("#progress"), unitLabel = $("#unitLabel"), levelLabel = $("#levelLabel");
-  var hero = $(".hero"), shapes = $$(".shape");
+  
   var wipe = $(".wipe"), panels = $$(".wipe-panel");
   var mfLines = $$(".mf");
   var roadPath = $("#roadPath"), roadWrap = $(".road-wrap"), steps = $$(".step");
@@ -143,16 +143,6 @@
       if (m.x > 0) m.x -= m.w;
       m.el.style.transform = "translate3d(" + m.x + "px,0,0)";
     });
-    // hero shapes float, follow the pointer and drift with the scroll
-    var hb = hero.getBoundingClientRect();
-    if (hb.bottom > 0) {
-      var sy = window.scrollY;
-      shapes.forEach(function (s, i) {
-        var d = (i % 3 + 1) * 14;
-        var fx = Math.sin(t * 0.6 + i * 1.7) * 8, fy = Math.cos(t * 0.5 + i) * 10;
-        s.style.transform = "translate3d(" + (mx * d + fx) + "px," + (my * d + fy - sy * (0.08 + i * 0.05)) + "px,0) rotate(" + (Math.sin(t * 0.3 + i) * 6 + sy * 0.02 * (i % 2 ? 1 : -1)) + "deg)";
-      });
-    }
     requestAnimationFrame(frame);
   }
 
