@@ -95,11 +95,11 @@ em{font-style:normal;color:var(--sage)}
 .shapes{position:absolute;inset:0;z-index:1;pointer-events:none}
 .shape{position:absolute;opacity:.9;will-change:transform}
 .shape path,.shape circle,.shape rect{fill:currentColor}
-.s1{color:var(--terracotta);width:clamp(70px,9vw,150px);right:14%;top:16%}
-.s2{color:var(--sage);width:clamp(60px,8vw,130px);right:30%;top:58%;rotate:12deg}
+.s1{color:var(--terracotta);width:clamp(70px,9vw,150px);right:22%;top:42%}
+.s2{color:var(--sage);width:clamp(60px,8vw,130px);right:36%;top:62%;rotate:12deg}
 .s3{color:var(--rose);width:clamp(46px,5vw,90px);right:7%;top:62%;rotate:14deg}
-.s4{color:var(--ochre);width:clamp(56px,6vw,110px);left:56%;top:22%}
-.s5{color:var(--blue-t);width:clamp(60px,7vw,120px);right:4%;top:30%;rotate:-6deg}
+.s4{color:var(--ochre);width:clamp(56px,6vw,110px);left:54%;top:11%}
+.s5{color:var(--blue-t);width:clamp(60px,7vw,120px);right:5%;top:12%;rotate:-6deg}
 .s6{color:var(--plum);width:clamp(40px,4.5vw,80px);left:44%;top:70%}
 .shape svg{width:100%}
 
