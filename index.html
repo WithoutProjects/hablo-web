@@ -1,34 +1,295 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hablo: learn languages step by step, free</title><meta name="description" content="Learn Spanish, Italian, English, French, Ukrainian or Russian step by step, from A0 to C2, with every rule explained in your own language. Free, no ads, no account.">
-<meta property="og:title" content="Hablo: learn languages step by step, free"><meta property="og:description" content="Learn Spanish, Italian, English, French, Ukrainian or Russian step by step, from A0 to C2, with every rule explained in your own language. Free, no ads, no account."><meta property="og:image" content="https://withoutprojects.github.io/hablo-web/press/img/icon.png">
-<link rel="icon" href="assets/hablo-icon.png"><link rel="stylesheet" href="assets/site.css"></head><body>
-<header class="wrap">
-<a class="brand" href=""><img src="assets/hablo-icon.png" alt="">Hablo</a>
-<nav><a href="" aria-current="page">Home</a><a href="teachers/">Teachers</a><a href="press/">Press</a><a href="news/">Newsletter</a><a href="support/">Support</a><a href="privacy/">Privacy</a></nav>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hablo: learn languages step by step, free</title>
+<meta name="description" content="Learn Spanish, Italian, English, French, Ukrainian or Russian step by step, from A0 to C2, with every rule explained in your own language. Free, no ads, no account. Get the free verbs guide and one email a month from a teacher.">
+<meta name="theme-color" content="#F5F3EE">
+<meta property="og:title" content="Hablo: learn languages step by step, free">
+<meta property="og:description" content="A free app made by a language teacher. Every word shown before you use it, every rule explained in your language. Get the free guide: Spanish verbs on one page.">
+<meta property="og:image" content="https://withoutprojects.github.io/hablo-web/assets/gift/verbs-guide-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/hablo-icon.png">
+<link rel="apple-touch-icon" href="assets/hablo-icon.png">
+<link rel="stylesheet" href="assets/home.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Top bar: brand, live unit counter tied to the scroll, menu -->
+<header class="bar" id="bar">
+  <a class="bar-brand" href="./" aria-label="Hablo, home"><img src="assets/hablo-icon.png" alt="" width="30" height="30"><span>Hablo</span></a>
+  <p class="bar-meta mono" aria-hidden="true"><span class="dot"></span><span id="unitLabel">Unit 01</span><span class="sep">/</span>56 · <span id="levelLabel">A0</span></p>
+  <nav class="bar-nav" aria-label="Main">
+    <a href="#courses">Courses</a>
+    <a href="#lesson">How it works</a>
+    <a href="teachers/">Teachers</a>
+    <a class="bar-cta" href="#newsletter">Free guide</a>
+  </nav>
+  <button class="bar-menu" id="menuBtn" aria-expanded="false" aria-controls="menu"><span class="mono">Menu</span><i></i></button>
+  <div class="bar-progress" aria-hidden="true"><i id="progress"></i></div>
 </header>
-<main class="wrap">
-<h1>Languages, one calm step at a time.</h1>
-<p class="lead">Hablo is a free app for iPhone (Android coming soon) that teaches Spanish, Italian, English, French, Ukrainian and Russian, from your very first word to C2. Every word is shown before you use it, and every rule is explained in your own language.</p>
-<p class="stores"><a class="pill" href="https://apps.apple.com/app/id6826839729">Download on the App Store</a> <a class="pill alt" href="news/?src=android">Android: get notified</a></p>
-<p class="muted small">Free. No ads, no account, no subscription.</p>
-<div class="grid">
-<div class="card"><h3>Explained in your language</h3><p>Explanations in English, Spanish, Italian, French, Ukrainian, German, Portuguese or Chinese.</p></div>
-<div class="card"><h3>Six courses, A0 to C2</h3><p>56 units per course, on a calm road of numbered units. Already know some? Pass a unit test and skip ahead.</p></div>
-<div class="card"><h3>Verbs you can see</h3><p>Stems in blue, endings in orange: <span class="stem">habl</span><span class="end">o</span>, <span class="stem">habl</span><span class="end">as</span>, <span class="stem">habl</span><span class="end">a</span>.</p></div>
-<div class="card"><h3>Review before you forget</h3><p>Today's review brings lessons back at the right time, and your mistakes wait until you get them right.</p></div>
-<div class="card"><h3>Listen and speak</h3><p>Listening questions, a natural voice, and shadowing: say the sentence back and see which words came through.</p></div>
-<div class="card"><h3>Games in the Lab</h3><p>Up to 14 short games, built only on what you have already learned.</p></div>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="#courses"><span class="mono">01</span>Courses</a>
+    <a href="#lesson"><span class="mono">02</span>How a lesson works</a>
+    <a href="#verbs"><span class="mono">03</span>Verbs you can see</a>
+    <a href="#newsletter"><span class="mono">04</span>Free guide</a>
+    <a href="teachers/"><span class="mono">05</span>For teachers</a>
+    <a href="support/"><span class="mono">06</span>Support</a>
+  </nav>
 </div>
-<!-- NEWSLETTER-SIGNUP -->
-<div class="card"><h3>Free guide: Spanish verbs on one page</h3><p>Plus one calm email a month from a teacher. <a href="news/?src=home">Get it free</a></p></div>
-<h2>Why I made Hablo</h2>
-<p>I'm a language teacher. I looked for an app to recommend to my students and kept finding the same thing: random words and memorised phrases, but nobody explaining how the language actually works. So I built the app I wanted to recommend: slow, clear, and free.</p>
-<p class="muted">— carla, creator of Hablo</p>
-<h2>How a lesson works</h2>
-<p>Each lesson opens with the new words, matched to their translation. Then one idea, two exercises, the next idea, two exercises, and a mix at the end. No block has more than 15 questions, so a lesson fits into a few quiet minutes. Each unit ends with a 10-question test.</p>
-<div class="card"><h3>Teaching a class?</h3><p>Hablo has no accounts and collects no data, and students can send you a progress report from the app. <a href="teachers/">See the guide and printable flyers for teachers</a>.</p></div>
-<p class="muted">Hablo means “I speak”.</p>
+
+<main id="main">
+
+<!-- 01 HERO -->
+<section class="hero" data-tone="sage">
+  <div class="shapes" aria-hidden="true">
+    <svg class="shape s1" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50"/></svg>
+    <svg class="shape s2" viewBox="0 0 100 100"><rect width="100" height="100" rx="30"/></svg>
+    <svg class="shape s3" viewBox="0 0 100 100"><path d="M50 4 Q56 4 60 9 L95 70 Q98 76 95 82 Q92 88 85 88 L15 88 Q8 88 5 82 Q2 76 5 70 L40 9 Q44 4 50 4Z"/></svg>
+    <svg class="shape s4" viewBox="0 0 100 100"><path d="M100.0 50.0 L99.5 53.6 L98.1 57.1 L96.0 60.2 L93.5 63.0 L90.9 65.5 L88.4 67.7 L86.3 70.0 L84.7 72.3 L83.6 75.1 L83.0 78.2 L82.4 81.7 L81.9 85.5 L81.0 89.3 L79.6 92.9 L77.6 96.0 L75.0 98.3 L71.9 99.6 L68.6 100.0 L65.1 99.6 L61.7 98.5 L58.4 97.2 L55.4 95.9 L52.6 95.0 L50.0 94.7 L47.4 95.0 L44.6 95.9 L41.6 97.2 L38.3 98.5 L34.9 99.6 L31.4 100.0 L28.1 99.6 L25.0 98.3 L22.4 96.0 L20.4 92.9 L19.0 89.3 L18.1 85.5 L17.6 81.7 L17.0 78.2 L16.4 75.1 L15.3 72.3 L13.7 70.0 L11.6 67.7 L9.1 65.5 L6.5 63.0 L4.0 60.2 L1.9 57.1 L0.5 53.6 L0.0 50.0 L0.5 46.4 L1.9 42.9 L4.0 39.8 L6.5 37.0 L9.1 34.5 L11.6 32.3 L13.7 30.0 L15.3 27.7 L16.4 24.9 L17.0 21.8 L17.6 18.3 L18.1 14.5 L19.0 10.7 L20.4 7.1 L22.4 4.0 L25.0 1.7 L28.1 0.4 L31.4 0.0 L34.9 0.4 L38.3 1.5 L41.6 2.8 L44.6 4.1 L47.4 5.0 L50.0 5.3 L52.6 5.0 L55.4 4.1 L58.4 2.8 L61.7 1.5 L65.1 0.4 L68.6 0.0 L71.9 0.4 L75.0 1.7 L77.6 4.0 L79.6 7.1 L81.0 10.7 L81.9 14.5 L82.4 18.3 L83.0 21.8 L83.6 24.9 L84.7 27.7 L86.3 30.0 L88.4 32.3 L90.9 34.5 L93.5 37.0 L96.0 39.8 L98.1 42.9 L99.5 46.4Z"/></svg>
+    <svg class="shape s5" viewBox="0 0 100 100"><path d="M50 2 Q55 2 59 5 L94 31 Q98 34 97 39 L84 85 Q82 90 77 91 L23 91 Q18 90 16 85 L3 39 Q2 34 6 31 L41 5 Q45 2 50 2Z"/></svg>
+    <svg class="shape s6" viewBox="0 0 100 100"><path d="M100.0 50.0 L99.7 53.4 L98.7 56.6 L97.3 59.7 L95.4 62.6 L93.2 65.3 L90.9 67.7 L88.7 70.0 L86.5 72.2 L84.6 74.5 L82.8 76.8 L81.2 79.3 L79.7 81.9 L78.2 84.7 L76.5 87.5 L74.6 90.4 L72.4 93.1 L69.9 95.4 L67.1 97.4 L63.9 98.9 L60.6 99.7 L57.1 100.0 L53.6 99.7 L50.2 98.9 L46.9 97.8 L43.7 96.5 L40.7 95.1 L37.9 93.8 L35.1 92.6 L32.3 91.6 L29.4 90.9 L26.4 90.3 L23.2 89.7 L19.9 89.1 L16.6 88.3 L13.3 87.2 L10.1 85.7 L7.2 83.8 L4.7 81.4 L2.7 78.6 L1.3 75.6 L0.4 72.3 L0.0 68.9 L0.0 65.4 L0.3 62.1 L0.7 58.9 L1.2 55.8 L1.5 52.9 L1.6 50.0 L1.5 47.1 L1.2 44.2 L0.7 41.1 L0.3 37.9 L0.0 34.6 L0.0 31.1 L0.4 27.7 L1.3 24.4 L2.7 21.4 L4.7 18.6 L7.2 16.2 L10.1 14.3 L13.3 12.8 L16.6 11.7 L19.9 10.9 L23.2 10.3 L26.4 9.7 L29.4 9.1 L32.3 8.4 L35.1 7.4 L37.9 6.2 L40.7 4.9 L43.7 3.5 L46.9 2.2 L50.2 1.1 L53.6 0.3 L57.1 0.0 L60.6 0.3 L63.9 1.1 L67.1 2.6 L69.9 4.6 L72.4 6.9 L74.6 9.6 L76.5 12.5 L78.2 15.3 L79.7 18.1 L81.2 20.7 L82.8 23.2 L84.6 25.5 L86.5 27.8 L88.7 30.0 L90.9 32.3 L93.2 34.7 L95.4 37.4 L97.3 40.3 L98.7 43.4 L99.7 46.6Z"/></svg>
+  </div>
+  <div class="hero-in">
+    <p class="eyebrow mono reveal"><span>N.º 1 — A free app by a language teacher</span><span class="hide-s">Spanish · Italian · English · French · Ukrainian · Russian</span></p>
+    <h1 class="hero-title" aria-label="Hablo. I speak.">
+      <span class="ht-line"><span class="stem">habl</span><span class="ending" id="ending"><span>o</span></span></span>
+    </h1>
+    <p class="hero-gloss mono" aria-hidden="true"><span id="person">yo</span> → <span id="gloss">I speak</span></p>
+    <div class="hero-foot">
+      <p class="hero-lead reveal">Languages, one calm step at a time. Every word is shown before you use it, and every rule is explained in your own language. <strong>Free. No ads. No account.</strong></p>
+      <div class="hero-ctas reveal">
+        <a class="btn btn-primary" href="#newsletter">Get the free guide <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="https://apps.apple.com/app/id6826839729">App Store</a>
+      </div>
+    </div>
+  </div>
+  <p class="scroll-cue mono" aria-hidden="true">Scroll — empezamos</p>
+</section>
+
+<!-- 02 PANEL WIPE: the road changes colour as you move up -->
+<section class="wipe" aria-label="Eight levels, eight colours">
+  <div class="wipe-stick">
+    <div class="wipe-panel p1"><span class="mono">Level 1 · A0–A1</span><b lang="es">Hola.</b></div>
+    <div class="wipe-panel p2"><span class="mono">Level 3 · A2</span><b lang="es">¿Qué tal?</b></div>
+    <div class="wipe-panel p3"><span class="mono">Level 6 · B2–C1</span><b lang="es">Ya hablo.</b></div>
+    <div class="wipe-panel p4">
+      <p class="mono">From hola to C2</p>
+      <h2>8 levels.<br>56 units.<br><em>One road.</em></h2>
+    </div>
+  </div>
+</section>
+
+<!-- 03 MANIFESTO: words light up as you scroll -->
+<section class="manifesto" aria-labelledby="mf">
+  <p class="label mono"><span class="dot"></span>Why Hablo</p>
+  <h2 id="mf" class="sr-only">Why Hablo</h2>
+  <div class="mf-lines">
+    <p class="mf" data-km="Unit 01"><span class="words">Every word is shown before you use it.</span></p>
+    <p class="mf" data-km="Unit 02"><span class="words">Every rule is explained in your language.</span></p>
+    <p class="mf" data-km="Unit 03"><span class="words">You learn how the language works,</span></p>
+    <p class="mf" data-km="Unit 04"><span class="words">not phrases to memorise.</span></p>
+  </div>
+</section>
+
+<!-- 04 MARQUEE of greetings -->
+<section class="marquee" aria-label="Hola, ciao, bonjour, hello, привіт, привет">
+  <div class="mq-row" data-speed="1"><div class="mq-track">
+    <span>hola</span><i class="b1"></i><span>ciao</span><i class="b2"></i><span>bonjour</span><i class="b3"></i><span>hello</span><i class="b4"></i><span>привіт</span><i class="b5"></i><span>привет</span><i class="b6"></i>
+  </div></div>
+  <div class="mq-row rev" data-speed="-1"><div class="mq-track outline">
+    <span>hablo</span><i class="b4"></i><span>parlo</span><i class="b5"></i><span>je parle</span><i class="b6"></i><span>I speak</span><i class="b1"></i><span>я розмовляю</span><i class="b2"></i><span>я говорю</span><i class="b3"></i>
+  </div></div>
+</section>
+
+<!-- 05 COURSES -->
+<section class="courses" id="courses" aria-labelledby="ct">
+  <div class="sec-head">
+    <p class="label mono"><span class="dot"></span>Six courses · 06</p>
+    <h2 id="ct" class="split">Pick a language. Start at the first word.</h2>
+    <p class="sec-lead">Each course runs from A0 to C2 in 56 units. Already know some? Pass a unit test and skip ahead.</p>
+  </div>
+  <ol class="course-list">
+    <li class="course" style="--t:var(--sage)"><span class="c-n mono">01</span><span class="c-name">Español</span><span class="c-en">Spanish</span><span class="c-meta mono">56 units · A0–C2</span><span class="c-hi" lang="es">hola</span></li>
+    <li class="course" style="--t:var(--blue-t)"><span class="c-n mono">02</span><span class="c-name">Italiano</span><span class="c-en">Italian</span><span class="c-meta mono">56 units · A0–C2</span><span class="c-hi" lang="it">ciao</span></li>
+    <li class="course" style="--t:var(--terracotta)"><span class="c-n mono">03</span><span class="c-name">English</span><span class="c-en">English</span><span class="c-meta mono">56 units · A0–C2</span><span class="c-hi">hello</span></li>
+    <li class="course" style="--t:var(--plum)"><span class="c-n mono">04</span><span class="c-name">Français</span><span class="c-en">French</span><span class="c-meta mono">56 units · A0–C2</span><span class="c-hi" lang="fr">bonjour</span></li>
+    <li class="course" style="--t:var(--ochre)"><span class="c-n mono">05</span><span class="c-name">Українська</span><span class="c-en">Ukrainian</span><span class="c-meta mono">56 units · A0–C2</span><span class="c-hi" lang="uk">привіт</span></li>
+    <li class="course" style="--t:var(--teal)"><span class="c-n mono">06</span><span class="c-name">Русский</span><span class="c-en">Russian</span><span class="c-meta mono">56 units · A0–C2</span><span class="c-hi" lang="ru">привет</span></li>
+  </ol>
+  <p class="courses-note mono">Explanations in English, Español, Italiano, Français, Українська, Deutsch, Português or 中文</p>
+</section>
+
+<!-- 06 HOW A LESSON WORKS: the road draws itself -->
+<section class="lesson" id="lesson" aria-labelledby="lt">
+  <div class="sec-head">
+    <p class="label mono"><span class="dot"></span>How a lesson works</p>
+    <h2 id="lt" class="split">A few quiet minutes. Never more than 15 questions in a row.</h2>
+  </div>
+  <div class="road-wrap">
+    <svg class="road" viewBox="0 0 400 1200" preserveAspectRatio="none" aria-hidden="true">
+      <path class="road-bg" d="M200 20 C 380 140, 380 260, 200 320 S 20 500, 200 620 S 380 800, 200 920 S 20 1080, 200 1180"/>
+      <path class="road-fg" id="roadPath" d="M200 20 C 380 140, 380 260, 200 320 S 20 500, 200 620 S 380 800, 200 920 S 20 1080, 200 1180"/>
+    </svg>
+    <ol class="steps">
+      <li class="step" style="--t:var(--sage)"><span class="node">1</span><div><p class="mono">Step 01</p><h3>New words first</h3><p>Every lesson opens by matching each new word to its translation. You never meet a word you have not seen.</p></div></li>
+      <li class="step" style="--t:var(--blue-t)"><span class="node">2</span><div><p class="mono">Step 02</p><h3>One idea</h3><p>One person, one rule, explained in your own language. Short, clear, with examples.</p></div></li>
+      <li class="step" style="--t:var(--terracotta)"><span class="node">3</span><div><p class="mono">Step 03</p><h3>Two exercises</h3><p>Use it straight away. Then the next idea, two more exercises, and so on.</p></div></li>
+      <li class="step" style="--t:var(--plum)"><span class="node">4</span><div><p class="mono">Step 04</p><h3>A mix at the end</h3><p>Everything together, so it sticks. Your mistakes wait until you get them right.</p></div></li>
+      <li class="step" style="--t:var(--ochre)"><span class="node">5</span><div><p class="mono">Step 05</p><h3>A 10-question unit test</h3><p>Pass it and the next unit opens. Pass it early and skip what you already know.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 07 SCROLLYTELLING PHONE -->
+<section class="tour" aria-labelledby="tt">
+  <div class="sec-head">
+    <p class="label mono"><span class="dot"></span>Inside the app</p>
+    <h2 id="tt" class="split">Calm on purpose.</h2>
+  </div>
+  <div class="tour-grid">
+    <div class="tour-phone" aria-hidden="true">
+      <div class="phone"><div class="screen">
+        <img src="assets/home/road.jpg" alt="" class="on" data-i="0" width="560" height="1258">
+        <img src="assets/home/words.jpg" alt="" data-i="1" width="560" height="1258" loading="lazy">
+        <img src="assets/home/verbs.jpg" alt="" data-i="2" width="560" height="1258" loading="lazy">
+        <img src="assets/home/games.jpg" alt="" data-i="3" width="560" height="1258" loading="lazy">
+        <img src="assets/home/speak.jpg" alt="" data-i="4" width="560" height="1258" loading="lazy">
+        <img src="assets/home/streak.jpg" alt="" data-i="5" width="560" height="1258" loading="lazy">
+      </div></div>
+    </div>
+    <ol class="tour-steps">
+      <li data-i="0" style="--t:var(--sage)"><div class="tour-mini" aria-hidden="true"><img src="assets/home/road.jpg" alt="" width="560" height="1258" loading="lazy"></div><p class="mono">01 — The road</p><h3>From <em>hola</em> to C2, one step at a time.</h3><p>Eight levels, 56 units, each with its own quiet colour. Each new idea is explained before you use it.</p></li>
+      <li data-i="1" style="--t:var(--sage)"><div class="tour-mini" aria-hidden="true"><img src="assets/home/words.jpg" alt="" width="560" height="1258" loading="lazy"></div><p class="mono">02 — Words</p><h3>Learn each word <em>before</em> you use it.</h3><p>Every lesson opens with its new words, explained in your language.</p></li>
+      <li data-i="2" style="--t:var(--blue-t)"><div class="tour-mini" aria-hidden="true"><img src="assets/home/verbs.jpg" alt="" width="560" height="1258" loading="lazy"></div><p class="mono">03 — Verbs</p><h3>See how every verb is <em>built</em>.</h3><p>The stem in blue, the ending in orange. Change the person and watch the ending move.</p></li>
+      <li data-i="3" style="--t:var(--plum)"><div class="tour-mini" aria-hidden="true"><img src="assets/home/games.jpg" alt="" width="560" height="1258" loading="lazy"></div><p class="mono">04 — The Lab</p><h3>Games that make it <em>stick</em>.</h3><p>Up to 14 short games, built only on what you have already learned.</p></li>
+      <li data-i="4" style="--t:var(--sage)"><div class="tour-mini" aria-hidden="true"><img src="assets/home/speak.jpg" alt="" width="560" height="1258" loading="lazy"></div><p class="mono">05 — Speak</p><h3>Say it out loud. See what <em>came through</em>.</h3><p>Listen to sentences from your lessons, repeat them and get feedback word by word.</p></li>
+      <li data-i="5" style="--t:var(--ochre)"><div class="tour-mini" aria-hidden="true"><img src="assets/home/streak.jpg" alt="" width="560" height="1258" loading="lazy"></div><p class="mono">06 — Every day</p><h3>A few minutes, <em>every day</em>.</h3><p>A quiet count of the days you practise. Miss one and you simply start again.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 08 VERB BUILDER (interactive) -->
+<section class="verbs" id="verbs" aria-labelledby="vt">
+  <div class="sec-head">
+    <p class="label mono"><span class="dot"></span>Try it · Verbs you can see</p>
+    <h2 id="vt" class="split">Stem in blue. Ending in orange. That's the whole trick.</h2>
+  </div>
+  <div class="vb">
+    <div class="vb-verbs" role="tablist" aria-label="Choose a verb">
+      <button role="tab" aria-selected="true" data-v="hablar">hablar <small>es</small></button>
+      <button role="tab" aria-selected="false" data-v="comer">comer <small>es</small></button>
+      <button role="tab" aria-selected="false" data-v="vivir">vivir <small>es</small></button>
+      <button role="tab" aria-selected="false" data-v="parlare">parlare <small>it</small></button>
+      <button role="tab" aria-selected="false" data-v="parler">parler <small>fr</small></button>
+    </div>
+    <div class="vb-stage" aria-live="polite">
+      <p class="vb-word"><span class="vb-pron" id="vbPron">yo</span> <span class="stem" id="vbStem">habl</span><span class="ending" id="vbEnd">o</span></p>
+      <p class="vb-eq mono"><span class="chip stem-chip" id="vbChipS">habl-</span> + <span class="chip end-chip" id="vbChipE">-o</span> = <span id="vbGloss">I speak</span></p>
+    </div>
+    <div class="vb-persons" id="vbPersons" role="group" aria-label="Choose a person"></div>
+  </div>
+</section>
+
+<!-- 09 NUMBERS -->
+<section class="numbers" aria-label="Hablo in numbers">
+  <dl>
+    <div><dt class="mono">courses</dt><dd data-count="6">6</dd></div>
+    <div><dt class="mono">units per course</dt><dd data-count="56">56</dd></div>
+    <div><dt class="mono">languages to explain in</dt><dd data-count="8">8</dd></div>
+    <div><dt class="mono">ads</dt><dd>0</dd></div>
+    <div><dt class="mono">price</dt><dd>0 €</dd></div>
+  </dl>
+</section>
+
+<!-- 10 NEWSLETTER -->
+<section class="news" id="newsletter" aria-labelledby="nt">
+  <div class="news-mq" aria-hidden="true">
+    <div class="mq-track"><span>Free guide</span><b>—</b><span>Guía gratis</span><b>—</b><span>One email a month</span><b>—</b><span>Free guide</span><b>—</b><span>Guía gratis</span><b>—</b><span>One email a month</span><b>—</b></div>
+  </div>
+  <div class="news-grid">
+    <div class="gift" id="gift">
+      <div class="gift-card"><img src="assets/gift/verbs-guide-cover.jpg" alt="Cover of the free guide Spanish verbs on one page" width="540" height="675" loading="lazy"></div>
+      <span class="gift-tag mono">PDF · 6 pages · free</span>
+    </div>
+    <div class="news-body">
+      <p class="label mono"><span class="dot"></span>Newsletter</p>
+      <h2 id="nt">Get <em>Spanish verbs on one page</em>, free.</h2>
+      <p class="news-lead">I'm Carla, a language teacher, and I made Hablo. Sign up and the guide arrives straight away. Then, once a month, one idea that unlocks a lot of a language, explained the way I explain it in class.</p>
+      <ul class="news-list">
+        <li><span class="mono">01</span>The stem + ending pattern behind every present-tense verb</li>
+        <li><span class="mono">02</span>The 12 irregulars you need first, and 30 everyday verbs</li>
+        <li><span class="mono">03</span>One email a month. What's new in Hablo, before anyone else</li>
+      </ul>
+      <!-- NEWSLETTER-SIGNUP -->
+      <div class="signup-box">
+        <iframe src="https://habloapp.substack.com/embed" title="Sign up to the Hablo newsletter" height="150" loading="lazy" scrolling="no"></iframe>
+      </div>
+      <p class="fine">Free. Leave with one click whenever you like. The emails are sent with Substack: see the <a href="privacy/#newsletter">privacy policy</a>. <span lang="es">¿Hablas español? <a href="es/news/">Apúntate aquí</a>.</span></p>
+      <!-- /NEWSLETTER-SIGNUP -->
+    </div>
+  </div>
+</section>
+
+<!-- 11 STORY -->
+<section class="story" aria-labelledby="st">
+  <p class="label mono"><span class="dot"></span>Why I made Hablo</p>
+  <h2 id="st" class="sr-only">Why I made Hablo</h2>
+  <blockquote>
+    <p class="mf"><span class="words">I looked for an app to recommend to my students. They all taught random words and memorised phrases. Nobody explained how the language works. So I built the one I wanted to recommend: slow, clear, and free.</span></p>
+    <footer class="mono">— Carla, language teacher, creator of Hablo</footer>
+  </blockquote>
+</section>
+
+<!-- 12 FAQ -->
+<section class="faq" aria-labelledby="ft">
+  <div class="sec-head">
+    <p class="label mono"><span class="dot"></span>Questions</p>
+    <h2 id="ft" class="split">What people usually ask.</h2>
+  </div>
+  <div class="faq-list">
+    <details><summary>Is Hablo really free?<i></i></summary><p>Yes. Every course, every level and every game is free. There are no ads and no subscription.</p></details>
+    <details><summary>Do I need an account?<i></i></summary><p>No. Your progress is saved on your phone. Hablo does not ask for your name or your email.</p></details>
+    <details><summary>Is there an Android version?<i></i></summary><p>Hablo is on the App Store for iPhone today. Android is coming to Google Play soon: sign up to the newsletter and you'll hear the day it's out.</p></details>
+    <details><summary>What do I get by email?<i></i></summary><p>The free guide straight away, then one email a month: one idea that unlocks a lot of a language, with a tiny exercise, plus what's new in Hablo. Nothing else, and you can leave with one click.</p></details>
+    <details><summary>I teach languages. Can my students use it?<i></i></summary><p>Yes, and they don't need accounts. There is a <a href="teachers/">guide and printable flyers for teachers</a>.</p></details>
+    <details><summary>I need help with the app.<i></i></summary><p>See the <a href="support/">support page</a> or write to <a href="mailto:infomatrs@gmail.com">infomatrs@gmail.com</a>.</p></details>
+  </div>
+</section>
+
 </main>
-<footer class="wrap">© 2026 WithoutProjects · <a href="mailto:infomatrs@gmail.com">infomatrs@gmail.com</a> · <a href="teachers/">For teachers</a> · <a href="press/">Press</a> · <a href="privacy/">Privacy</a></footer>
-</body></html>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="foot-mq" aria-hidden="true"><div class="mq-track"><span>hablo</span><b>·</b><span>hablas</span><b>·</b><span>habla</span><b>·</b><span>hablamos</span><b>·</b><span>hablo</span><b>·</b><span>hablas</span><b>·</b><span>habla</span><b>·</b><span>hablamos</span><b>·</b></div></div>
+  <div class="foot-grid">
+    <div>
+      <p class="foot-big"><span class="stem">habl</span><span class="ending">o</span></p>
+      <p class="mono foot-mean">“Hablo” means “I speak”.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="https://apps.apple.com/app/id6826839729"><span class="mono">01</span>App Store<b aria-hidden="true">↗</b></a></li>
+      <li><a href="#newsletter"><span class="mono">02</span>Free guide<b aria-hidden="true">→</b></a></li>
+      <li><a href="teachers/"><span class="mono">03</span>Teachers<b aria-hidden="true">→</b></a></li>
+      <li><a href="press/"><span class="mono">04</span>Press<b aria-hidden="true">→</b></a></li>
+      <li><a href="mailto:infomatrs@gmail.com"><span class="mono">05</span>Email<b aria-hidden="true">↗</b></a></li>
+    </ul>
+  </div>
+  <div class="foot-base mono">
+    <span>© 2026 WithoutProjects</span>
+    <span>Made in Spain by a language teacher</span>
+    <span>Madrid · <span id="clock">--:--</span></span>
+    <span><a href="support/">Support</a> · <a href="privacy/">Privacy</a></span>
+  </div>
+</footer>
+
+<!-- Floating call to action, shown after the hero, hidden near the sign-up -->
+<a class="float-cta" id="floatCta" href="#newsletter" aria-hidden="true" tabindex="-1"><span class="dot"></span>Free verbs guide <span aria-hidden="true">→</span></a>
+
+<script src="assets/home.js" defer></script>
+</body>
+</html>
