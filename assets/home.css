@@ -13,8 +13,8 @@
   --tone:var(--sage);
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:96px}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{overflow-x:clip;-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
 h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.035em;line-height:1.02}
@@ -209,7 +209,7 @@ section{position:relative}
 .numbers div:nth-child(4) dd,.numbers div:nth-child(5) dd{color:var(--sage)}
 
 /* ---------- newsletter ---------- */
-.news{padding:0 0 18vh;background:var(--paper)}
+.news{padding:0 0 18vh;background:var(--paper);overflow:hidden}
 .news-mq{overflow:hidden;white-space:nowrap;background:var(--sage);color:#fff;padding:3vh 0;margin-bottom:14vh;rotate:-1.5deg;width:110%;margin-left:-5%;transform-origin:center}
 .news-mq .mq-track{font-size:clamp(40px,6vw,96px)}
 .news-mq b{opacity:.5;font-weight:400}

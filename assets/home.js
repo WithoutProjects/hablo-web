@@ -125,6 +125,8 @@
     if (floatCta) {
       var nb = news.getBoundingClientRect(), fb = foot.getBoundingClientRect();
       var show = y > vh * 0.9 && !(nb.top < vh && nb.bottom > 0) && fb.top > vh;
+      // on phones it would cover the text, so only show it while scrolling back up
+      if (innerWidth < 700 && bar.classList.contains("hidden")) show = false;
       floatCta.classList.toggle("show", show);
     }
   }
