@@ -9,7 +9,7 @@
 // Social bios link here as /get/?src=tiktok (instagram, youtube, threads, pdf...).
 // With an App Store Connect provider token (PT), every source becomes its own
 // campaign (ct), so App Store Connect > Analytics > Campaigns shows downloads per network.
-var PT = ''; // provider token from App Store Connect > Analytics > Campaigns (same for all links)
+var PT = '129081610'; // provider token from App Store Connect > Analytics > Campaigns (same for all links)
 var APP = 'https://apps.apple.com/app/id6826839729';
 (function () {
   var src = (new URLSearchParams(location.search).get('src') || 'web').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 30) || 'web';
