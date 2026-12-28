@@ -28,6 +28,17 @@ var APP = 'https://apps.apple.com/app/id6826839729';
 <p class="muted small">Hablo for Android is in testing on Google Play. Leave your email and you'll hear the day it's out.</p>
 <p><a href="../resources/">More free worksheets (PDF) →</a></p>
 </main>
-<script>document.getElementById('appstore').href = window.HABLO_APP_URL;</script>
+<script>
+document.getElementById('appstore').href = window.HABLO_APP_URL;
+// Spanish speakers learning English (src=instagram-ingles, tiktok-ingles…) see the page in Spanish.
+if (/ingles/.test(new URLSearchParams(location.search).get('src') || '')) {
+  document.documentElement.lang = 'es';
+  document.querySelector('main h1').textContent = 'Aprende inglés gratis con Hablo';
+  document.querySelector('main .lead').textContent = 'Hecha por una profesora. Cada regla explicada en español, paso a paso, del A0 al C2. Sin anuncios y sin cuenta.';
+  document.getElementById('appstore').textContent = 'Descargar en la App Store';
+  document.querySelector('main .pill.alt').textContent = 'Android: avísame';
+  document.querySelector('main .muted').textContent = 'Hablo para Android está en pruebas en Google Play. Deja tu email y te avisamos el día que salga.';
+}
+</script>
 <footer class="wrap">© 2026 WithoutProjects · <a href="../privacy/">Privacy</a></footer>
 </body></html>
