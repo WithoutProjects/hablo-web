@@ -6,19 +6,28 @@
 <link rel="icon" href="../assets/hablo-icon.png"><link rel="stylesheet" href="../assets/site.css">
 <script>
 // QR codes in the free PDFs point here. iPhone, iPad and Mac go straight to the App Store.
+// Social bios link here as /get/?src=tiktok (instagram, youtube, threads, pdf...).
+// With an App Store Connect provider token (PT), every source becomes its own
+// campaign (ct), so App Store Connect > Analytics > Campaigns shows downloads per network.
+var PT = ''; // provider token from App Store Connect > Analytics > Campaigns (same for all links)
+var APP = 'https://apps.apple.com/app/id6826839729';
 (function () {
+  var src = (new URLSearchParams(location.search).get('src') || 'web').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 30) || 'web';
+  var url = PT ? APP + '?pt=' + PT + '&ct=' + src + '&mt=8' : APP;
+  window.HABLO_APP_URL = url;
   var ua = navigator.userAgent || '';
   var apple = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) || /Macintosh/.test(ua);
-  if (apple) location.replace('https://apps.apple.com/app/id6826839729');
+  if (apple) location.replace(url);
 })();
 </script></head><body>
 <header class="wrap"><a class="brand" href="../"><img src="../assets/hablo-icon.png" alt="">Hablo</a></header>
 <main class="wrap">
 <h1>Learn languages for free with Hablo</h1>
 <p class="lead">Made by a language teacher. Spanish, Italian, French, English, Ukrainian and Russian, from your first word to C2. No ads, no account.</p>
-<p class="stores"><a class="pill" href="https://apps.apple.com/app/id6826839729">Download on the App Store</a> <a class="pill alt" href="../news/?src=android">Android: get notified</a></p>
+<p class="stores"><a class="pill" id="appstore" href="https://apps.apple.com/app/id6826839729">Download on the App Store</a> <a class="pill alt" href="../news/?src=android">Android: get notified</a></p>
 <p class="muted small">Hablo for Android is in testing on Google Play. Leave your email and you'll hear the day it's out.</p>
 <p><a href="../resources/">More free worksheets (PDF) →</a></p>
 </main>
+<script>document.getElementById('appstore').href = window.HABLO_APP_URL;</script>
 <footer class="wrap">© 2026 WithoutProjects · <a href="../privacy/">Privacy</a></footer>
 </body></html>
